@@ -1,0 +1,1 @@
+# 2025-FSEC-AI-Challenge-Financial-AI-Model-Challenge
